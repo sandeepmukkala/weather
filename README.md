@@ -1,16 +1,14 @@
 # Weather Project
 
-> This project compares and analyzes precipitation data of Seattle and New York cities recorded at specific stations from 2018 to 2022.
+> This project compares and analyzes precipitation data of Seattle and New York cities recorded at sepcific stations from 2018 to 2022.
 
 ---
 
 ## Project Overview
 
-Provide a short and concise overview of the project. Mention the problem it solves, the data used, and the key outcomes or findings.
-
-- **Objective:** Clearly state the main goal of the project.
-- **Domain:** (e.g., Healthcare, Finance, E-commerce, etc.)
-- **Key Techniques:** (e.g., Regression, Classification, Clustering, NLP, Time Series)
+- **Objective:** This project compares and analyzes precipitation data of Seattle and New York cities recorded at sepcific stations from 2018 to 2022 //TODO.
+- **Domain:** Weather analysis
+- **Key Techniques:** (e.g., Regression, Classification, Clustering, NLP, Time Series) //TODO
 
 ---
 
