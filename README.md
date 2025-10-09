@@ -42,31 +42,28 @@
 See `requirements.txt`. 
 
 ## Analysis
-
-Describe the notebooks and/or scripts used to perform the analysis. Specify the order in which the code should be run to reproduce the results.
-
-    - Loading Data:
-        - Loaded the `seattle_rain.csv` and `ny_rain.csv` using Pandas library into DataFrames.
-    - Preprocessing:
-        - Cleaning: 
-            - 1. Parsed DATE to datetime
-            - 2. Handled missing values of precipitation with mean of the day and mean of the month.
-        - Feature Engineering:
-            - Merged Seattle rain DataFrame with New York rain DataFrame on DATE
-            - Converted the resultant DataFrame that is obtained after merging to tidy format with columns as DATE, city, precipitaion
-            - Added new columns `day_of_year`, `month` and `any_precipitation` to the tidy DataFrame(`seattle_newyork_rain`)
-    - Exploratory Data Analysis:
-        - Lineplots of daily precipitaion for Seattle and New York.
-        - Boxplots of precipitation by month for Seattle and New York.
-        - Barplots of mean monthly precipitation for Seattle and New York.
-        - Barplots of monthly proportion of rainy days for Seattle and New York. 
-        - Statistical tests:
-            - Welch's t-test per month for comparing mean daily precipitation between Seattle and New York.
-            - Two-proportion z-test per month for comparing rainy days between Seattle and New York. 
-    - Analysis Code, Datasets and Clean Data files:
-        - Analysis code is located in code/Weather_Data.ipynb
-        - Datasets are located in data/seattle_rain.csv and data/ny_rain.csv
-        - Clean Data is saved in data/clean_seattle_newyork_rain.csv         
+- Loading Data:
+    - Loaded the `seattle_rain.csv` and `ny_rain.csv` using Pandas library into DataFrames.
+- Preprocessing:
+    - Cleaning: 
+        - Parsed DATE to datetime
+        - Handled missing values of precipitation with mean of the day and mean of the month.
+    - Feature Engineering:
+        - Merged Seattle rain DataFrame with New York rain DataFrame on DATE
+        - Converted the resultant DataFrame that is obtained after merging to tidy format with columns as DATE, city, precipitaion
+        - Added new columns `day_of_year`, `month` and `any_precipitation` to the tidy DataFrame(`seattle_newyork_rain`)
+- Exploratory Data Analysis:
+    - Lineplots of daily precipitaion for Seattle and New York.
+    - Boxplots of precipitation by month for Seattle and New York.
+    - Barplots of mean monthly precipitation for Seattle and New York.
+    - Barplots of monthly proportion of rainy days for Seattle and New York. 
+    - Statistical tests:
+        - Welch's t-test per month for comparing mean daily precipitation between Seattle and New York.
+        - Two-proportion z-test per month for comparing rainy days between Seattle and New York. 
+- Analysis Code, Datasets and Clean Data files:
+    - Analysis code is located in code/Weather_Data.ipynb
+    - Datasets are located in data/seattle_rain.csv and data/ny_rain.csv
+    - Clean Data is saved in data/clean_seattle_newyork_rain.csv         
 
 
 ---
@@ -98,7 +95,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 ## Acknowledgements
-
 - Tools/libraries used
     - numpy
     -pandas
