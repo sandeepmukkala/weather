@@ -82,6 +82,11 @@ See `requirements.txt`.
      
 ---
 
+## Report
+- Communicate the Results report is located in reports/Report_Communicate_the_Results.pdf
+
+---
+
 ## Authors
 
 - Raja Sandeep Mukkala - [@sandeepmukkala](https://github.com/sandeepmukkala)
