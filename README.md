@@ -1,6 +1,6 @@
 # Weather Project
 
-> This project compares and analyzes precipitation data of Seattle and New York cities recorded at sepcific stations from 2018 to 2022.
+> This project compares and analyzes precipitation data of Seattle and New York cities recorded at specific stations from 2018 to 2022.
 
 ---
 
@@ -97,7 +97,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Acknowledgements
 - Tools/libraries used
     - numpy
-    -pandas
-    -matplotlib
-    -seaborn
-    -VS Code
+    - pandas
+    - matplotlib
+    - seaborn
